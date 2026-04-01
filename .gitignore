@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+
+# Model Files
+# Although dermal_model.pth is 46MB (under GiHub's 100MB limit), 
+# consider ignoring it if you train models frequently to save LFS storage
+# *.pth
+
+# Large Image Datasets
+1. Eczema 1677/
+10. Warts Molluscum and other Viral Infections - 2103/
+2. Melanoma 15.75k/
+3. Atopic Dermatitis - 1.25k/
+4. Basal Cell Carcinoma (BCC) 3323/
+5. Melanocytic Nevi (NV) - 7970/
+6. Benign Keratosis-like Lesions (BKL) 2624/
+7. Psoriasis pictures Lichen Planus and related diseases - 2k/
+8. Seborrheic Keratoses and other Benign Tumors - 1.8k/
+9. Tinea Ringworm Candidiasis and other Fungal Infections - 1.7k/
+
+# Logs and training results
+training_results/
